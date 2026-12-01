@@ -1,12 +1,16 @@
 # Hi, I'm Nikhil Kumar 👋
 
-### Aspiring Business Analyst & Data Analyst | Python | SQL | Power BI | Excel
+### Data Analyst | Python | SQL | Power BI | Excel | Business Intelligence
 
-I'm an aspiring Business Analyst and Data Analyst based in Melbourne, Australia, with a Master of Business Analytics from La Trobe University, specialising in Supply Chain and Logistics.
 
-I enjoy analysing business problems, identifying performance trends, exploring opportunities for process improvement, and transforming data into meaningful business insights using Python, SQL, Excel, and Power BI.
 
-I'm continuing to develop my portfolio through business analytics and data analytics projects, focusing on KPI reporting, operational performance, business intelligence, and data-driven decision-making.
+I'm a Master of Business Analytics graduate from La Trobe University, specialising in Supply Chain and Logistics, with practical experience in data analytics through academic coursework and independent projects.
+
+I work with Python, SQL, Excel, and Power BI to clean and analyse datasets, explore business trends, and develop interactive dashboards that communicate meaningful insights.
+
+My portfolio includes projects in hotel booking analytics, customer churn analysis, healthcare analytics, and predictive inventory management, focusing on data cleaning, exploratory data analysis, KPI reporting, and business intelligence.
+
+I'm currently seeking opportunities in Data Analytics, Business Intelligence, and Reporting Analytics, including graduate programs, paid internships, and junior-level positions across Australia.
 
 ---
 
